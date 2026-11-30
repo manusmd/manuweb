@@ -4,7 +4,7 @@ import { TYPE_TOKENS, type Minutia, type MinutiaType } from './tokens';
 /**
  * FingerMatch's forensic backdrop: a cool near-black canvas with a faint teal
  * measurement grid and a soft vignette — the instrument environment the
- * scanner frames sit inside. Counterpart to Feinwerk's drafting board.
+ * scanner frames sit inside — the forensic counterpart to afterhive's Liquid field.
  */
 export function FingermatchBackdrop() {
   return (

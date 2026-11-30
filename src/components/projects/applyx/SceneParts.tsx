@@ -4,8 +4,8 @@ import { STATUS, type StatusKey } from '@/components/projects/applyx/tokens';
 /**
  * ApplyX's signature backdrop: the calm navy app shell. A deep navy base, a
  * faint data-table dot grid, a soft indigo focus glow up top, and a hint of the
- * app's left sidebar rail. This is the counterpart to Feinwerk's drafting board
- * and afterhive's Liquid field — it gives the page the ApplyX app's identity.
+ * app's left sidebar rail. This is the counterpart to afterhive's Liquid field
+ * — it gives the page the ApplyX app's identity.
  */
 export function ApplyxBackdrop() {
   return (
